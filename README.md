@@ -6,13 +6,13 @@ The goal of this project is to analyze factors affecting student performance and
 ## Dataset     
 
 The dataset includes:            
- 
+ * Lunch type                                   
+* Test preparation course                    
+* Reading, Writing, and Math scores
 * Gender                               
 * Race/Ethnicity                           
 * Parental level of education
-* Lunch type                                   
-* Test preparation course                    
-* Reading, Writing, and Math scores                                
+                                
                    
 ## Workflow                                                                  
      

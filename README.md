@@ -10,7 +10,7 @@ The dataset includes:
 * Test preparation course                    
 * Reading, Writing, and Math scores
 * Gender                               
-* Race/Ethnicity                           
+* Race/Ethnicity                             
 * Parental level of education
                                 
                    

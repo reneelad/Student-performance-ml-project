@@ -11,7 +11,7 @@ The dataset includes:
 * Reading, Writing, and Math scores
 * Gender                               
 * Race/Ethnicity                             
-* Parental level of education
+* Parental level of education  
                                 
                    
 ## Workflow                                                                  
